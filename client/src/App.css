@@ -1,0 +1,207 @@
+/* =========================
+   MODERN CHAT THEME (SaaS STYLE)
+========================= */
+
+/* :root {
+  --bg: #0f172a;
+  --panel: rgba(255, 255, 255, 0.04);
+  --sidebar: rgba(255, 255, 255, 0.03);
+  --chat: transparent;
+
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --text-h: #ffffff;
+
+  --accent: #7c3aed;
+  --accent2: #06b6d4;
+
+  --border: rgba(255, 255, 255, 0.08);
+
+  --input: rgba(255, 255, 255, 0.05);
+
+  font-family: ui-sans-serif, system-ui, Arial;
+} */
+
+/* =========================
+   GLOBAL
+========================= */
+/* * {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1e293b, #0f172a);
+  color: var(--text);
+} */
+
+/* =========================
+   ROOT LAYOUT
+========================= */
+/* #root {
+  height: 100vh;
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+} */
+
+/* =========================
+   SIDEBAR (GLASS PANEL)
+========================= */
+/* .sidebar {
+  width: 280px;
+  background: var(--sidebar);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px; */
+/* }
+
+.sidebar div {
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: var(--muted);
+  transition: 0.2s ease;
+  background: transparent;
+} */
+
+/* .sidebar div:hover {
+  background: rgba(124, 58, 237, 0.15);
+  color: var(--text);
+  transform: translateX(3px);
+} */
+
+/* =========================
+   CHAT PANEL (CARD STYLE)
+========================= */
+/* .chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+
+  background: var(--panel);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+} */
+
+/* =========================
+   MESSAGES AREA
+========================= */
+/* .messages {
+  flex: 1;
+  padding: 18px;
+  overflow-y: auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+} */
+
+/* =========================
+   MESSAGE BUBBLES (MODERN)
+========================= */
+/* .msg {
+  max-width: 70%;
+  padding: 10px 14px;
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border);
+
+  backdrop-filter: blur(10px);
+
+  transition: 0.2s ease;
+}
+
+.msg:hover {
+  transform: translateY(-1px);
+  background: rgba(124, 58, 237, 0.12);
+}
+
+.msg b {
+  display: block;
+  color: var(--accent2);
+  font-size: 12px;
+  margin-bottom: 4px;
+} */
+
+/* =========================
+   INPUT BAR (FLOATING STYLE)
+========================= */
+/* .input {
+  display: flex;
+  gap: 10px;
+  padding: 14px;
+  border-top: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.input input {
+  flex: 1;
+  padding: 12px 14px;
+
+  background: var(--input);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+
+  color: var(--text);
+  outline: none;
+
+  transition: 0.2s;
+}
+
+.input input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.2);
+}
+
+.input button {
+  padding: 12px 16px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: white;
+
+  cursor: pointer;
+  font-weight: 600;
+
+  transition: 0.2s;
+}
+
+.input button:hover {
+  transform: scale(1.05);
+  opacity: 0.95;
+} */
+
+/* =========================
+   SCROLLBAR (CLEAN)
+========================= */
+/* .messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.messages::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+} */
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+/* h1, h2, h3 {
+  margin: 0;
+  color: var(--text-h);
+}
+
+p {
+  margin: 0;
+  color: var(--muted);
+} */
